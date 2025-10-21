@@ -1,0 +1,30 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://danielantony2511_db_user:yYSrkITDH8ZQJoyP@boacluster.d0obdf7.mongodb.net/biy_banking_admin?retryWrites=true&w=majority
+
+jackson:
+  default-property-inclusion: NON_NULL
+  date-format: yyyy-MM-dd HH:mm:ss
+
+devtools:
+  restart:
+    enabled: true
+
+logging:
+  level:
+    org.mongodb.driver: DEBUG
+    root: INFO
+
+biy:
+  compliance:
+    checks: PCI_DSS,GLBA,KYC_AML,SANDBOX
+  accessibility:
+    checks: CONTRAST,KEYBOARD,ARIA_LABELS,TEXT_RESIZE,SCREEN_READER
+    wcag-level: AA
+    min-score: 80
